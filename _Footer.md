@@ -1,0 +1,1 @@
+Copyright ©️ 2021 Benjamin Selig. Licensed under the EUPL v1.2
