@@ -8,4 +8,4 @@ After making sure that you use the right server software, download the [CommandA
 
 All dependencies set? Alright, now drag & drop VestriaDice inside your plugins folder and restart your server. Please remember, neither a reload of the server nor the plugin will work, you have to restart the whole server.
 
-## [Configuration]()
+## [Configuration](https://github.com/Loapu/VestriaDice/wiki/Configuration)
